@@ -35,11 +35,9 @@
   content: "";
   position: absolute;
   inset: 0;
-  background: linear-gradient(
-    180deg,
-    rgba(10, 20, 35, 0.45) 0%,
-    rgba(8, 15, 25, 0.65) 100%
-  );
+  background: linear-gradient(180deg,
+      rgba(10, 20, 35, 0.45) 0%,
+      rgba(8, 15, 25, 0.65) 100%);
   z-index: 2;
 }
 
@@ -179,7 +177,7 @@
 
 .how-it-works__header {
   text-align: center;
-  margin-bottom: var(--space-16);
+  margin-bottom: var(--space-4);
 }
 
 .how-it-works__steps {
@@ -197,7 +195,7 @@
 
 .membership__header {
   text-align: center;
-  margin-bottom: var(--space-12);
+  margin-bottom: var(--space-5);
 }
 
 .membership__grid {
@@ -230,6 +228,7 @@
   .hero__title {
     line-height: 50px;
   }
+
   .hero__cta {
     flex-direction: column;
     align-items: stretch;
@@ -247,15 +246,15 @@
     flex-direction: column;
     align-items: center;
     text-align: center;
-    padding: var(--space-6);
+    padding: var(--space-4);
   }
 
   .founder-card__img-wrap {
     order: 2;
     width: 100%;
-    max-width: 280px;
+    max-width: 320px;
     min-width: unset;
-    height: 280px;
+    height: 320px;
     border-radius: 24px;
   }
 
@@ -302,7 +301,29 @@
   }
 
   .membership__grid {
-    grid-template-columns: 1fr;
+    display: flex;
+    flex-direction: row;
+    grid-template-columns: unset;
+    gap: var(--space-5);
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    padding-bottom: var(--space-2);
+    margin-inline: calc(-1 * var(--container-pad));
+    padding-inline: var(--container-pad);
+  }
+
+  .membership__grid .tier-card {
+    flex: 0 0 auto;
+    min-width: min(320px, 85vw);
+    max-width: min(320px, 85vw);
+    scroll-snap-align: start;
+  }
+
+  .member-title {
+    font-size: 34px;
+    margin-bottom: var(--space-5);
   }
 
   .how-it-works__steps::before {

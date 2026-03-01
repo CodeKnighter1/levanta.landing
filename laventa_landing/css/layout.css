@@ -72,7 +72,6 @@ section {
   font-weight: 700;
   line-height: 1.2;
   color: var(--color-text-primary);
-  margin-bottom: var(--space-4);
 }
 
 .section-desc {
@@ -99,5 +98,8 @@ section {
   :root { --section-pad-y: 3rem; }
   .container {
     padding-inline: 14px;
+  }
+  .section-title {
+    font-size: var(--fs-xl);
   }
 }
