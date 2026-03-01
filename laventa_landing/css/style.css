@@ -1,0 +1,319 @@
+/* ─────────────────────────────────────────────────────────
+   STYLE.CSS — Section-specific styles
+───────────────────────────────────────────────────────── */
+
+/* ─── Hero ────────────────────────────────────────────── */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding-block: 7rem 5rem;
+  overflow: hidden;
+  background: var(--color-bg-primary);
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background:
+    radial-gradient(ellipse 80% 60% at 50% 40%, rgba(30, 156, 255, 0.06) 0%, transparent 65%),
+    linear-gradient(180deg, #1a3a5c 0%, #152d47 60%, #00172D 100%);
+}
+
+.hero__mountains {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+.hero__mountains::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(10, 20, 35, 0.45) 0%,
+    rgba(8, 15, 25, 0.65) 100%
+  );
+  z-index: 2;
+}
+
+.hero__mountains img {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+  object-fit: cover;
+  object-position: center bottom;
+  display: block;
+  filter: contrast(1.1) brightness(0.55) saturate(0.9);
+}
+
+.hero__figure {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  width: 280px;
+  opacity: 0.18;
+  pointer-events: none;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 3;
+  max-width: 1300px;
+  gap: var(--space-6);
+}
+
+.hero__title {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 7vw, 4rem);
+  font-weight: 700;
+  line-height: 78px;
+  letter-spacing: -0.01em;
+  color: var(--color-text-primary);
+}
+
+.hero__sub {
+  font-size: var(--fs-md);
+  color: var(--color-text-primary);
+  line-height: 100%;
+  max-width: 500px;
+  margin-inline: auto;
+}
+
+.hero__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  flex-wrap: wrap;
+}
+
+/* ─── Pillars Section ─────────────────────────────────── */
+.pillars {
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.pillars__header {
+  text-align: center;
+  margin-bottom: var(--space-10);
+}
+
+/* ─── Goal Section ────────────────────────────────────── */
+.goal-section {
+  background: var(--color-bg-primary);
+  padding-block: var(--space-10);
+  border-top: 1px solid var(--color-border-subtle);
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+/* ─── Why Different ───────────────────────────────────── */
+.why-different {
+  background: var(--color-bg-secondary);
+  padding-block: var(--space-10);
+  padding-inline: var(--space-2);
+}
+
+.why-different__inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-10);
+  align-items: center;
+}
+
+.why-different__left .section-label {
+  margin-bottom: var(--space-1);
+}
+
+.why-different__left .section-title {
+  margin-bottom: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .why-different__left .section-label {
+    text-align: center;
+  }
+
+  .why-different__left .section-title {
+    text-align: center;
+  }
+
+  .why-different__intro {
+    text-align: center;
+  }
+}
+
+.why-different__intro {
+  font-size: var(--fs-md);
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin-bottom: var(--space-6);
+}
+
+.why-different__right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+/* ─── Founder Section ─────────────────────────────────── */
+.founder {
+  background: var(--color-bg-primary);
+}
+
+/* ─── How It Works ────────────────────────────────────── */
+.how-it-works {
+  background: var(--color-bg-secondary);
+}
+
+.how-it-works__header {
+  text-align: center;
+  margin-bottom: var(--space-16);
+}
+
+.how-it-works__steps {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-8);
+  max-width: 1000px;
+  margin-inline: auto;
+}
+
+/* ─── Membership ──────────────────────────────────────── */
+.membership {
+  background: var(--color-bg-secondary);
+}
+
+.membership__header {
+  text-align: center;
+  margin-bottom: var(--space-12);
+}
+
+.membership__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--space-5);
+}
+
+/* ─── PDF CTA ─────────────────────────────────────────── */
+.pdf-cta {
+  background: var(--color-bg-secondary);
+  padding-block: var(--space-16);
+  text-align: center;
+}
+
+
+/* ─── Responsive ──────────────────────────────────────── */
+@media (max-width: 900px) {
+  .why-different__inner {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+  }
+
+  .membership__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero__title {
+    line-height: 50px;
+  }
+  .hero__cta {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .pillars__header {
+    margin-bottom: var(--space-4);
+  }
+
+  .founder .container {
+    padding-inline: 6px;
+  }
+
+  .founder-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: var(--space-6);
+  }
+
+  .founder-card__img-wrap {
+    order: 2;
+    width: 100%;
+    max-width: 280px;
+    min-width: unset;
+    height: 280px;
+    border-radius: 24px;
+  }
+
+  .founder-card__content {
+    order: 1;
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .founder-card__label {
+    margin-bottom: var(--space-3);
+  }
+
+  .founder-card__quote {
+    margin-bottom: var(--space-5);
+  }
+
+  .how-it-works .container {
+    padding-inline: 6px;
+  }
+
+  .how-it-works__steps {
+    gap: var(--space-4);
+  }
+
+  .how-step__arrow {
+    display: none;
+  }
+
+  .step-item {
+    border-radius: 24px;
+    padding: var(--space-5) var(--space-5);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+  }
+
+  .step-item,
+  .step-item--right {
+    flex-direction: row;
+  }
+
+  .step-item__number {
+    font-size: 2.5rem;
+    color: rgba(30, 156, 255, 0.2);
+  }
+
+  .membership__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .how-it-works__steps::before {
+    display: none;
+  }
+
+  .why-different .container {
+    padding-inline: 6px;
+  }
+
+  .pdf-cta {
+    padding: var(--space-12) var(--space-1);
+  }
+}

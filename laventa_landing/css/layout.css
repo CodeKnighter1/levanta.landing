@@ -1,0 +1,103 @@
+/* ─── Body & Base ─────────────────────────────────────── */
+html {
+  font-family: var(--font-body);
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ─── Container ───────────────────────────────────────── */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  padding-inline: var(--container-pad);
+  margin-inline: auto;
+}
+
+/* ─── Section Spacing ─────────────────────────────────── */
+section {
+  padding-block: var(--section-pad-y);
+}
+
+/* ─── Grid Helpers ────────────────────────────────────── */
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: var(--space-6); }
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-6); }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--space-6); }
+
+/* ─── Flex Helpers ────────────────────────────────────── */
+.flex       { display: flex; }
+.flex-col   { display: flex; flex-direction: column; }
+.items-center  { align-items: center; }
+.justify-center{ justify-content: center; }
+.justify-between{ justify-content: space-between; }
+.gap-4      { gap: var(--space-4); }
+.gap-6      { gap: var(--space-6); }
+.gap-8      { gap: var(--space-8); }
+
+/* ─── Text Alignment ──────────────────────────────────── */
+.text-center { text-align: center; }
+.text-left   { text-align: left; }
+
+/* ─── Dividers ────────────────────────────────────────── */
+.divider {
+  width: 48px;
+  height: 3px;
+  background: var(--color-accent);
+  border-radius: var(--radius-full);
+  margin-inline: auto;
+  margin-block: var(--space-4);
+}
+
+/* ─── Section Label ───────────────────────────────────── */
+.section-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: var(--fs-sm);
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-label);
+  margin-bottom: var(--space-1);
+}
+
+/* ─── Section Title ───────────────────────────────────── */
+.section-title {
+  font-family: var(--font-display);
+  font-size: 32px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-text-primary);
+  margin-bottom: var(--space-4);
+}
+
+.section-desc {
+  margin-inline: auto;
+  font-size: var(--fs-md);
+  color: var(--color-text-secondary);
+  max-width: 740px;
+  line-height: 1.25;
+  font-weight: 400;
+}
+
+/* ─── Responsive ──────────────────────────────────────── */
+@media (max-width: 900px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  :root { --section-pad-y: 4rem; }
+  .section-label { text-align: center; }
+}
+
+@media (max-width: 600px) {
+  .grid-4 { grid-template-columns: repeat(2, 1fr); gap: var(--space-4);}
+  .grid-3,
+  .grid-2 { grid-template-columns: 1fr; }
+  :root { --section-pad-y: 3rem; }
+  .container {
+    padding-inline: 14px;
+  }
+}
