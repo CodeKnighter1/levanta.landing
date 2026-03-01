@@ -1,7 +1,7 @@
 (function () {
     'use strict';
 
-    /* ─── Navbar scroll ────────────────────────────────── */
+    /* Navbar scroll */
     const navbar = document.querySelector('.navbar');
     if (navbar) {
         function onScroll() {
@@ -11,7 +11,7 @@
         onScroll();
     }
 
-    /* ─── Scroll reveal ────────────────────────────────── */
+    /* Scroll reveal */
     const revealEls = document.querySelectorAll('.reveal');
     if (revealEls.length) {
         const observer = new IntersectionObserver(
@@ -28,7 +28,7 @@
         revealEls.forEach((el) => observer.observe(el));
     }
 
-    /* ─── Smooth anchor scroll ──────────────────────────── */
+    /* Smooth anchor scroll */
     document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
         anchor.addEventListener('click', function (e) {
             const id = this.getAttribute('href');

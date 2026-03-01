@@ -73,4 +73,7 @@
   --container-max: 1440px;
   --container-pad: 2rem;
   --section-pad-y: 6rem;
+
+  /* Breakpoints (CSS da @media ichida ishlatish uchun ma’lumot) */
+  /* --bp-mobile: 600px; --bp-tablet: 900px; */
 }

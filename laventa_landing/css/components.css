@@ -38,7 +38,7 @@
   color: var(--color-accent);
 }
 
-/* ─── Buttons ─────────────────────────────────────────── */
+/* Buttons */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -79,7 +79,7 @@
   font-size: var(--fs-base);
 }
 
-/* ─── Icon Card (Pillars) ─────────────────────────────── */
+/* Icon Card (Pillars) */
 .pillar-card {
   display: flex;
   flex-direction: column;
@@ -125,7 +125,6 @@
     radial-gradient(circle at center, rgba(30, 156, 255, 0.5), rgba(30, 156, 255, 0.12) 55%, transparent 80%);
   border-radius: 50%;
   color: var(--color-accent);
-  /* box-shadow: 0 0 40px var(--color-accent-glow); */
   position: relative;
   z-index: 1;
 }
@@ -147,7 +146,7 @@
 }
 
 .pillar-card-deck {
-  display: none; /* katta ekranlarda joy egallamasin */
+  display: none; 
   align-items: center;
   font-family: var(--font-display);
   font-weight: 400;
@@ -155,7 +154,7 @@
   letter-spacing: 0;
 }
 
-/* ─── Differentiator Item ─────────────────────────────── */
+/* Differentiator Item */
 .diff-item {
   display: flex;
   align-items: center;
@@ -214,7 +213,7 @@
   color: var(--color-text-secondary);
   line-height: 1.65;
 }
-/* how_step section_______________*/
+/* how_step section */
 .how-step {
   display: flex;
   align-items: center;
@@ -320,7 +319,7 @@
   opacity: 0.7;
 }
 
-/* ─── Membership Tier Card ────────────────────────────── */
+/* Membership Tier Card */
 .tier-card {
   background: var(--color-bg-card);
   border: 1px solid var(--color-border);
@@ -569,7 +568,7 @@
   }
 
   .pillar-card-deck {
-    display: block; /* kichik ekranlarda ko‘rinsin va joy egallasin */
+    display: block; 
   }
 
   .how-step {
